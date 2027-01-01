@@ -33,7 +33,7 @@ No model comes with ModelInspect. You download models yourself, under their own 
 
 ## Install the Mac app
 
-1. Download [ModelInspect-0.3.1-macos-arm64.dmg](https://github.com/dw425/modelinspect-downloads/releases/download/v0.3.1/ModelInspect-0.3.1-macos-arm64.dmg) (about 36 MB).
+1. Download [ModelInspect-0.3.1-macos-arm64.dmg](https://github.com/dw425/modelinspect-downloads/releases/download/v0.3.1/ModelInspect-0.3.1-macos-arm64.dmg) (about 33 MB).
 2. Open it and drag ModelInspect to Applications.
 3. Open ModelInspect. Its window uses Chrome, Edge, Brave or Chromium if you have one of them, and
    otherwise opens in your default browser.
